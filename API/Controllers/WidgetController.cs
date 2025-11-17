@@ -35,7 +35,12 @@ namespace Onion.Controllers
             if (widget == null)
                 return NotFound();
 
-            return Ok(new WidgetReadModel(widget));
+            if(widget != null)
+            {
+                return Ok(new WidgetReadModel(widget));
+            }
+
+            return Ok();
         }
 
        
